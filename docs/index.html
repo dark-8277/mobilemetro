@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>라이브메트로 개인정보 처리방침</title>
+<meta name="description" content="라이브메트로 Android 앱의 역 검색, 열차 조회, 기기 저장 정보, 광고, 개인정보 삭제 방법과 문의처를 안내합니다.">
+<style>
+:root{color-scheme:light dark;--paper:#fff;--ink:#192e34;--muted:#496369;--mint:#036856;--line:#d8e5e2;--pale:#eef8f5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.8;word-break:keep-all;overflow-wrap:anywhere;letter-spacing:-.018em}
+main{max-width:49rem;margin:auto;padding:clamp(24px,5vw,54px) clamp(18px,4.6vw,40px)}
+h1,h2{line-height:1.4;letter-spacing:-.04em;text-wrap:balance}
+h1{font-size:clamp(1.65rem,5vw,2.2rem);margin:0;padding-top:1.2rem;border-top:5px solid var(--mint)}
+h1+p{color:var(--muted);margin:.45rem 0 1.6rem;font-size:.94rem}code{font:inherit}
+a{color:var(--mint);text-underline-offset:.22em;text-decoration-thickness:1px}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px}a:hover{text-decoration-thickness:2px}
+nav{margin:1.75rem 0 .15rem;border-radius:14px;background:var(--pale);padding:1rem 1.4rem}
+nav strong{font-size:1.03rem}ol{margin:.25rem 0;padding-left:1.15rem;column-count:2;column-gap:2.4rem}
+nav li{break-inside:avoid}nav a{display:inline-block;padding:.25rem 0}
+section{padding:1.5rem 0 .8rem}section+section,footer{border-top:1px solid var(--line)}
+h2{font-size:1.32rem;margin:0 0 .85rem;scroll-margin-top:1.25rem}
+p,ul{margin:.7rem 0}ul{padding-left:1.3rem}li+li{margin-top:.5rem}nav li+li{margin-top:0}
+li::marker{color:var(--mint);font-weight:650}
+footer{padding-top:1rem;color:var(--muted);display:flex;justify-content:space-between;gap:.75rem;font-size:.94rem}
+@media(max-width:680px){ol{column-count:1}nav a{padding:.43rem 0}h2{font-size:1.21rem}}
+@media(prefers-color-scheme:dark){:root{--paper:#101c20;--ink:#edf6f5;--muted:#b3c6c9;--mint:#7ae5c9;--line:#32454b;--pale:#192e32}}
+@media print{nav,footer{display:none}main{max-width:none;padding:0}h2{break-after:avoid}p,li{orphans:2;widows:2}body{font-size:11pt;line-height:1.5;background:white;color:black}}
+</style>
+</head>
+<body>
+<main id="top">
+<h1>라이브메트로 개인정보 처리방침</h1>
+<p>시행일 2026년 12월 15일 · Android 앱 <code>realmetro.com</code></p>
+<p>라이브메트로 운영자 이준형은 지하철 노선도, 역 검색, 경로 찾기와 열차 위치를 제공할 때 어떤 정보를 어떻게 처리하는지 안내합니다.</p>
+<p><strong>회원가입 없이 사용할 수 있습니다.</strong> 앱은 휴대폰의 GPS 위치 권한을 요청하지 않습니다. 지도에 표시되는 위치는 지하철 열차의 위치입니다.</p>
+<nav aria-label="목차"><strong>목차</strong>
+<ol>
+<li><a href="#part-1">역 검색과 경로 찾기</a></li>
+<li><a href="#part-2">실시간 열차 조회와 서버 기록</a></li>
+<li><a href="#part-3">기기에 저장되는 정보와 삭제 방법</a></li>
+<li><a href="#part-4">Google AdMob 광고와 이용자의 선택</a></li>
+<li><a href="#part-5">외부 서비스와 국외 처리</a></li>
+<li><a href="#part-6">보관 기간과 파기</a></li>
+<li><a href="#part-7">정보 보호와 이용자 권리</a></li>
+<li><a href="#part-8">문의 및 피해 구제</a></li>
+<li><a href="#part-9">처리방침 변경</a></li>
+</ol>
+</nav>
+<section aria-labelledby="part-1">
+<h2 id="part-1">1. 역 검색과 경로 찾기</h2>
+<p>역 이름 검색과 출발역·도착역 간 경로 계산은 기기에서 이루어집니다. 검색어와 출발역·도착역을 열차 조회 서버에 보내지 않습니다. 실시간 열차를 표시할 때는 선택한 호선 정보가 서버에 전송됩니다.</p>
+<p>앱은 연락처, 사진, 카메라, 마이크에 대한 접근 권한을 요청하지 않습니다. 사용자가 서울시 API 인증키를 입력할 필요도 없습니다.</p>
+</section>
+<section aria-labelledby="part-2">
+<h2 id="part-2">2. 실시간 열차 조회와 서버 기록</h2>
+<p>앱이 열차 위치를 조회하거나 새로고침할 때 운영자의 조회 서버로 선택한 호선 코드를 보냅니다. 이 과정에서 서버와 호스팅 서비스가 IP 주소, 접속 시각, 요청 경로, 앱 버전, 응답 상태 등 통신에 필요한 정보를 처리할 수 있습니다. 이 정보는 열차 위치를 제공하고 오류를 확인하며 비정상적인 이용을 방지하는 데 쓰입니다.</p>
+<p>조회 서버는 서울시 열린데이터광장에 호선명과 운영자의 인증키로 열차 위치를 요청합니다. 이때 이용자의 IP 주소나 휴대폰 식별자를 서울시 조회 항목으로 전달하지 않습니다.</p>
+</section>
+<section aria-labelledby="part-3">
+<h2 id="part-3">3. 기기에 저장되는 정보와 삭제 방법</h2>
+<ul>
+<li><strong>열차 위치</strong> · 최근에 조회한 호선의 열차 번호, 역, 방향, 행선지와 수신 시각을 기기에 저장할 수 있습니다. 새 정보를 받으면 해당 호선의 기록을 갱신합니다.</li>
+<li><strong>구간별 운행 시간</strong> · 열차 움직임을 추정하기 위해 관측된 구간별 이동·정차 시간을 저장합니다. 추정에 사용하는 표본은 최근 42일 이내의 자료로 제한합니다. 실제 저장된 자료는 42일이 지난 뒤에도 기기에 남을 수 있습니다.</li>
+<li><strong>광고 선택</strong> · Google의 동의 관리 도구가 광고 관련 선택과 동의 상태를 기기에 저장할 수 있습니다.</li>
+</ul>
+<p>기기에서 앱에 저장된 정보를 지우려면 <strong>Android 설정 → 앱 → 라이브메트로 → 저장공간 → 데이터 삭제</strong>를 선택하거나 앱을 삭제하세요. 메뉴 이름은 기기에 따라 다릅니다. 기기에서 데이터를 삭제해도 서버나 Google이 이미 처리한 정보까지 함께 삭제되지는 않습니다.</p>
+</section>
+<section aria-labelledby="part-4">
+<h2 id="part-4">4. Google AdMob 광고와 이용자의 선택</h2>
+<p>라이브메트로는 배너 광고를 위해 Google AdMob을 사용합니다. Google의 모바일 광고 SDK는 광고 제공, 실적 측정, 분석 및 부정 이용 방지를 위해 다음 정보를 수집하거나 광고 파트너와 공유할 수 있습니다.</p>
+<ul>
+<li>IP 주소와 이를 바탕으로 추정한 대략적인 위치</li>
+<li>Android 광고 ID, 앱 세트 ID 및 해당하는 경우 기기에 로그인한 계정과 관련된 식별자</li>
+<li>앱 실행, 탭, 광고 노출·클릭 등 앱이나 광고와의 상호작용 정보</li>
+<li>앱 실행 시간, 비정상 종료, 에너지 사용량 등 성능 및 진단 정보</li>
+</ul>
+<p>앱은 Google의 동의 관리 도구(UMP)로 광고 요청 가능 여부를 확인합니다. 지역과 설정에 따라 동의 화면이 표시될 수 있습니다. <strong>더보기 → 광고 개인정보 설정</strong> 메뉴가 표시되면 해당 메뉴에서 선택을 변경할 수 있습니다.</p>
+<p>지원되는 Android 기기에서는 설정에서 ‘광고 ID’를 검색해 광고 ID를 삭제하거나 재설정할 수 있습니다. <a href="https://myadcenter.google.com/">Google 내 광고 센터</a>에서도 맞춤 광고 설정을 관리할 수 있습니다. 맞춤 광고를 꺼도 일반 광고가 표시될 수 있습니다.</p>
+</section>
+<section aria-labelledby="part-5">
+<h2 id="part-5">5. 외부 서비스와 국외 처리</h2>
+<p>라이브메트로 운영자는 이용자의 개인정보를 판매하지 않습니다. 아래 서비스의 운영 과정에서 정보가 인터넷을 통해 미국 등 국외 서버로 전송되거나 처리될 수 있습니다.</p>
+<ul>
+<li><strong>서버 운영</strong> · 실시간 열차 조회 시 OpenAI의 ChatGPT Sites와 Cloudflare 인프라가 요청 전달, 서비스 운영 및 보안을 위해 제2항에 기재한 접속 정보를 처리할 수 있습니다. <a href="https://openai.com/policies/privacy-policy/">OpenAI 개인정보 처리방침</a>과 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보 처리방침</a>에서 관련 내용을 확인할 수 있습니다.</li>
+<li><strong>광고와 동의 관리</strong> · Google LLC 및 관련 광고 파트너가 광고 요청, 광고 표시 또는 동의 상태 확인 과정에서 제4항에 기재한 정보를 처리할 수 있습니다. 처리 항목은 이용자의 선택, 지역과 광고 설정에 따라 달라집니다. <a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google의 파트너 앱 데이터 사용 안내</a>와 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>을 참고하세요.</li>
+</ul>
+<p>기기에서 네트워크 연결을 끄면 새 실시간 열차 정보를 받을 수 없고 광고 등 인터넷 연결이 필요한 기능이 제한됩니다. 외부 링크를 열면 해당 사이트의 개인정보 처리방침이 적용됩니다.</p>
+</section>
+<section aria-labelledby="part-6">
+<h2 id="part-6">6. 보관 기간과 파기</h2>
+<ul>
+<li><strong>열차 조회와 접속 기록</strong> · 운영자는 열차 위치 응답을 호선별로 최대 60초간 재사용합니다. 이 시간은 열차 정보의 갱신 주기입니다. 접속 기록은 호스팅 서비스의 로그 보관 설정과 정책에 따라 별도로 처리됩니다.</li>
+<li><strong>광고 정보</strong> · Google이 처리하는 정보는 종류, 사용 목적, 이용자의 설정에 따라 보관 기간이 달라집니다. <a href="https://policies.google.com/technologies/retention?hl=ko">Google의 데이터 보관 및 삭제 기준</a>을 확인할 수 있습니다.</li>
+<li><strong>문의 정보</strong> · 이용자가 이메일로 문의한 경우 회신 주소와 문의 내용을 답변 및 후속 처리에 필요한 기간 동안 사용합니다.</li>
+</ul>
+<p>운영자는 직접 관리하는 개인정보의 처리 목적을 달성하면 지체 없이 파기합니다. 법령에 따라 보존할 필요가 있으면 필요한 항목만 분리해 법정 기간 동안 보관한 후 파기합니다. 전자파일은 복구하기 어려운 방법으로 삭제하고 종이 자료는 분쇄하거나 소각합니다.</p>
+</section>
+<section aria-labelledby="part-7">
+<h2 id="part-7">7. 정보 보호와 이용자 권리</h2>
+<p>앱은 열차 조회 서버와 HTTPS로 통신합니다. 운영자는 서울시 인증키를 서버에 분리해 보관하고 관리 권한을 제한합니다.</p>
+<p>이용자와 법정대리인은 개인정보 열람, 정정, 삭제, 처리정지 또는 동의 철회를 요청할 수 있습니다. 필요한 경우 본인이나 대리 권한을 확인한 뒤 관련 법령에 따라 처리하고 결과를 안내합니다. 법령상 요청에 응할 수 없는 경우 그 사유를 안내합니다.</p>
+<p>만 14세 미만 아동의 개인정보를 동의에 근거해 처리해야 하는 경우 법정대리인의 동의가 필요합니다. 아동의 개인정보 처리나 삭제에 관한 문의도 아래 방법으로 접수할 수 있습니다.</p>
+</section>
+<section aria-labelledby="part-8">
+<h2 id="part-8">8. 문의 및 피해 구제</h2>
+<p><strong>운영자 및 개인정보 문의 담당</strong> · 이준형<br />
+<strong>이메일</strong> · <a href="mailto:pole84233@gmail.com"><span>pole84233@gmail.com</span></a></p>
+<p>개인정보 열람·정정·삭제, 처리정지 또는 동의 철회를 원하시면 요청 내용과 함께 위 이메일로 문의해 주세요. 공개 게시판에 개인정보를 남기지 마세요. 문의할 때 비밀번호, 인증키, 광고 ID 등은 보내지 마세요.</p>
+<p>개인정보 침해 상담은 개인정보침해 신고센터(국번 없이 118), 분쟁 조정은 개인정보분쟁조정위원회(1833-6972)에 요청할 수 있습니다.</p>
+</section>
+<section aria-labelledby="part-9">
+<h2 id="part-9">9. 처리방침 변경</h2>
+<p>처리 항목이나 이용 목적 등 중요 사항이 변경되면 이 페이지에 변경 내용과 시행일을 안내합니다. 법령에 따라 별도 안내나 동의가 필요한 경우 해당 절차를 진행합니다.</p>
+</section>
+<footer><span>라이브메트로</span><a href="#top">맨 위로</a></footer>
+</main>
+</body>
+</html>
