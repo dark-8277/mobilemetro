@@ -1,0 +1,8 @@
+.openai/hosting.json
+/dist/*-apk.zip
+/dist/*-aab.zip
+/release/
+*.apk
+*.aab
+*.jks
+*.keystore
