@@ -3,6 +3,7 @@
 앱 1.4.7 빌드 31의 다운로드 페이지입니다.
 
 - [제작 가이드](dist/LiveMetro-Download-Guide.md)
+- [오픈소스 및 외부 구성요소](OPEN_SOURCE.md)
 - [페이지 소스 ZIP 다운로드](dist/LiveMetro-Download-Page-Source.zip?raw=true)
 - [APK·AAB 다운로드 페이지](https://livemetro-files.ljunh277.chatgpt.site/)
 
